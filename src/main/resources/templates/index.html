@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Home</title>
+    <link rel="stylesheet" href="/styles/style.css"/>
+    <link rel="icon" href="data:;base64,="> <!-- явно отключить авто‑запрос браузера-->
+
+</head>
+
+<body>
+
+<div class="image-wrapper">
+
+    <img src="/img/S.jpg" alt="Музыкальные ноты" class="S-img">
+
+    <div class="content-layer">
+        <h1>Добро пожаловать!</h1>
+        <p>Это приветственная страница музыкального приложения</p>
+        <a href="/second-page" style="color: blue;" th:text="'Перейти'"></a>
+    </div>
+
+</div>
+</body>
+</html>

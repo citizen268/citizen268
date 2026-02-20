@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Вторая страница</title>
+
+    <!--подключение стилей-->
+    <link rel="stylesheet" th:href="@{/styles/style.css}"/>
+    <link rel="stylesheet" th:href="@{/styles/second-page.css}"/>
+    <link rel="stylesheet" th:href="@{/styles/my-audio.css}"/>
+    <link rel="stylesheet" th:href="@{/styles/screen-frame.css}"/>
+
+    <!--подключение скриптов-->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script th:src="@{/scripts/second-page.js}" defer></script>
+    <script th:src="@{/scripts/my-audio.js}" defer></script>
+    <script th:src="@{/scripts/screen-frame.js}" defer></script>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('/service-worker.js')
+                    .then(reg => console.log('SW registered:', reg.scope))
+                    .catch(err => console.error('SW registration failed:', err));
+            });
+        }
+    </script>
+
+</head>
+
+<body>
+
+<div th:fragment="content">
+
+    <div class="top-tab">
+        <button id="tab-player" class="tab active" type="button">Плеер</button>
+    </div>
+
+<!--ВКЛАДКА panel-player-->
+    <div id="panel-player" class="panel">
+
+        <!-- Фрейм экрана эквалайзера -->
+        <div class="screen-frame">
+            <!-- Контейнер эквалайзера -->
+            <div class="equalizer">
+                <!-- Отдельные полосы эквалайзера -->
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+
+        </div>
+
+        <!--экран плеера-->
+        <div>
+            <canvas id="screen-canvas"></canvas>
+        </div>
+
+        <div class="wrapper">
+
+            <audio class="my-audio" controls preload="metadata">
+
+                <source th:src="@{/media/Duncan_Laurence_Fletcher_-_Arcade_71849017.mp3}" type="audio/mpeg">
+                <source th:src="@{/media/JRY_feat_Rooty50_ottenkov_serogo_-_Pray_62698970.mp3}" type="audio/mpeg">
+                <source th:src="@{/media/Vaults_-_One_Last_Night_OST_50_Ottenkov_Serogo_64550298.mp3}" type="audio/mpeg">
+                <source th:src="@{/media/ZAYN_Taylor_Swift_50_ottenkov_serogo_2017_-_I_Dont_Wanna_Live_Forever_63369262.mp3}" type="audio/mpeg">
+
+            </audio>
+
+        </div>
+
+        <img src="/img/trafaret-аa.JPG" alt="трафарет" class="trafaret-аa-img">
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

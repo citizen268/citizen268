@@ -1,0 +1,56 @@
+
+body {
+    margin-top: 5px;
+    margin-left: 500px;
+    height: 750px;
+    max-width: 450px;
+    border-radius: 5px;
+    border: 1px solid rgba(128, 188, 255, 0.67);
+    background-color: rgba(255, 255, 255, 0.71);
+    box-shadow: 0 0 40px rgba(28, 134, 253, 0.67);
+}
+
+.image-wrapper {
+    margin-top: 10px;
+    height: 700px;
+    max-width: 470px;
+    position: relative; /* родительский контейнер для абсолютного позиционирования */
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*img <img src="/img/S-jpg" alt="Музыкальные ноты" class="S-img">*/
+.S-img {
+    margin-top: 130px;
+    left: -0.1%;
+    width: 400px;
+    height: 500px;
+    object-fit: cover;       /* сохранит пропорции и заполнит */
+    z-index: -1;             /* чтобы быть за контентом */
+    justify-content: center;
+    align-items: center;
+}
+
+.content-layer {
+    position: absolute; /* Абсолютное позиционирование */
+    top: -80%; /* Перемещаем элемент на 20% сверху */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #000000; /* Чёрный цвет текста */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Текстовая тень */
+    background-color: transparent; /* Прозрачный фон */
+}
+
+/*ТЕКСТ*/
+h1, p, a {
+    color: #000000; /* Чёрный цвет текста */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Текстовая тень */
+
+}

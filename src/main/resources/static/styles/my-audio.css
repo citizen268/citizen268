@@ -1,0 +1,15 @@
+.wrapper {
+max-width: 100%;      /* совпадает с .my-audio */
+    border-radius: 30px;
+    box-shadow: 0 0 40px rgb(158, 204, 255);
+    background: transparent; /* сам контейнер прозрачный */
+    overflow: hidden;
+}
+
+.my-audio {
+    width: 100%;             /* задаёт размер плеера */
+max-width: 600px;
+    border-radius: 6px;
+display: block;
+    overflow: hidden;
+}

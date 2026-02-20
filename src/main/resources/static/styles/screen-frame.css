@@ -1,0 +1,49 @@
+.screen-frame {
+    margin:auto;
+    margin-top:10px;
+    margin-bottom: 18px;
+    display: flex;                /* чтобы центрировать canvas */
+    align-items: center;
+    justify-content: center;
+    max-width: 420px;
+    height: 400px;      /* фиксированная видимая высота */
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    box-shadow: 0 0 40px rgb(158, 204, 255);
+    background-color: rgba(2, 77, 161, 0.67);
+}
+
+.equalizer {
+    margin-top: 120px;
+    display: flex;
+    align-items: flex-end; /* фиксируем нижние края полос */
+    height: 200px; /* высота области эквалайзера */
+    gap: 15px;
+}
+
+/* Полосы спектра звука */
+.bar {
+    position: relative;
+    margin-top: 0;
+    width: 30px;
+    height: 50px;
+    background-color: transparent; /* Прозрачный фон */
+    background: linear-gradient(180deg,#9bd,#06f);
+    border-bottom: solid 5px rgba(194, 221, 252, 0.68); /* Видимая граница снизу */
+    margin-right: 5px;
+    animation-duration: .5s;
+    transition: height 120ms linear;
+    overflow: visible; /*важно — чтобы блоки не обрезались */
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+/* Задержки анимации для разнообразия динамики */
+.bar:nth-of-type(1) {animation-delay: 0.2s;}
+.bar:nth-of-type(2) {animation-delay: 0.2s;}
+.bar:nth-of-type(3) {animation-delay: 0.2s;}
+.bar:nth-of-type(4) {animation-delay: 0.2s;}
+.bar:nth-of-type(5) {animation-delay: 0.2s;}
+.bar:nth-of-type(6) {animation-delay: 0.2s;}
+.bar:nth-of-type(7) {animation-delay: 0.2s;}
+.bar:nth-of-type(8) {animation-delay: 0.2s;}
